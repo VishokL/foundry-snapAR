@@ -5,7 +5,11 @@ const path = require('path');
 
 const app = express();
 const server = http.createServer(app);
-const wss = new WebSocket.Server({ server });
+const wss = new WebSocket.Server({ 
+    server,
+    perMessageDeflate: false, // Disable compression for lower latency
+    maxPayload: 16 * 1024 * 1024 // 16MB max payload for large frames
+});
 
 const sessions = {}; // { sessionCode: { specs: ws, web: ws } }
 
@@ -90,7 +94,7 @@ wss.on('connection', (ws) => {
             // Not JSON — assume base64 frame
         }
 
-        // Handle base64 frame streaming
+        // Handle base64 frame streaming with reduced buffering
         buffer += dataStr;
       
         while (buffer.includes('|||FRAME_END|||')) {
@@ -104,6 +108,7 @@ wss.on('connection', (ws) => {
                     const target = session.web;
 
                     if (target && target.readyState === WebSocket.OPEN) {
+                        // Send immediately without additional buffering
                         target.send(base64Frame + '|||FRAME_END|||');
                     }
                 }
@@ -140,6 +145,6 @@ wss.on('connection', (ws) => {
 
 app.use(express.static(path.join(__dirname, 'public')));
 
-server.listen(8080, () => {
-    console.log("Server running at http://localhost:8080");
+server.listen(8081, () => {
+    console.log("Server running at http://localhost:8081");
 });

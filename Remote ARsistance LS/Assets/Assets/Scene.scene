@@ -12,40 +12,29 @@
     - !<own> aa71ed36-ef15-4298-9632-24af0e903f6a
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
-      - |
-        id: 1
-        name: Layer 1
-        color: 0
-
-      - |
-        id: 2
-        name: Composite
-        color: 1
-
+      - "id: 1\nname: Layer 1\ncolor: 0\n"
+      - "id: 2\nname: Composite\ncolor: 1\n"
     HasOrtho: true
   RenderOutput: !<reference> ea20ef5d-bb14-4f8f-8a59-51d79cff71f0
   RenderPreviewOutput: !<reference> 923415f5-4245-4675-ade1-6d69d6d23e71
   RenderOverlayOutput: !<reference> ea20ef5d-bb14-4f8f-8a59-51d79cff71f0
   PhysicsRootWorldSettings: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/00000000-0000-0065-0000-000000000064>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Camera Object
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 40.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> 00000000-0000-0065-0000-000000000065
     - !<own> 5c341693-ec49-40ad-940a-62315fe68e90
 - !<Camera/00000000-0000-0065-0000-000000000065>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Camera
   Enabled: true
   renderLayer: 1
@@ -75,39 +64,34 @@
   RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
   DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/0005641c-028d-459a-0000-000000014b4d>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Lighting
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 00056e79-b066-62ca-0000-000000001406
     - !<own> 0005641c-028d-4630-0000-000000014b56
-  Components:
-    []
+  Components: []
 - !<SceneObject/0005641c-028d-4630-0000-000000014b56>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Light
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 40.000000, y: 85.000000, z: 20.000000}
-    rotation: {x: 70.000000, y: 10.000000, z: 150.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 40.000000, y: 85.000000, z: 20.000000}
+    Rotation: {x: 70.000000, y: 10.000000, z: 150.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> 0005641c-028d-463e-0000-000000014b59
 - !<LightSource/0005641c-028d-463e-0000-000000014b59>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Light Source
   Enabled: true
   renderLayer: 1835007
@@ -139,23 +123,20 @@
   DecayLimit: false
   DecayRange: 40.000000
 - !<SceneObject/00056e79-b066-62ca-0000-000000001406>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Envmap
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 65.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 65.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> 00056e79-b066-62f1-0000-000000001409
 - !<LightSource/00056e79-b066-62f1-0000-000000001409>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Light Source
   Enabled: true
   renderLayer: 1835007
@@ -187,24 +168,22 @@
   DecayLimit: false
   DecayRange: 40.000000
 - !<SceneObject/02e392bf-6835-4740-b298-80a55206c18c>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Full Frame Region
   Enabled: true
   Layers: 1048576
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 8459b74f-5b2f-4ec9-85ea-a644fd14bbf2
   Components:
     - !<own> 0749cc9f-5f41-422f-925e-0eaaf1ddf344
     - !<own> 5a517ca0-ed14-4e63-a74d-3f3026bc1317
 - !<ScreenTransform/0749cc9f-5f41-422f-925e-0eaaf1ddf344>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -236,62 +215,54 @@
     right: 0.000000
     top: 0.000000
 - !<ScreenRegionComponent/07ef50a3-4184-4bfa-ae76-87cf7cb1fa6e>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Region
   Enabled: true
   ScreenRegionType: SafeRender
   ResizeWithKeyboard: false
 - !<SceneObject/090cf3c2-949e-4ff5-a17c-1be6b2d22f23>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: LookAtPlaceHolder
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> 54e43bbf-111a-436f-9d9b-8e4a4628f329
 - !<SceneObject/19141c2d-47d1-441c-ab7e-198caef795d0>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: ChatText
   Enabled: true
   Layers: 2
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> 30fd10a9-68c9-467a-a460-f68d21122a58
     - !<own> d41c0924-b0e7-451e-ae09-0e6bd6367088
 - !<SceneObject/240511ea-f74d-4aee-8e82-0ff883f4d4f3>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: VirtualElements
   Enabled: true
   Layers: 4
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> c6b78e13-5e6c-43e0-8e67-c0f890384ff0
     - !<own> f0b35c5e-fc5b-4b24-9d4f-4c93e0b9c855
 - !<Camera/270ed220-ad2d-414e-afb0-0cdf10046c5b>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Camera
   Enabled: false
   renderLayer: 1048576
@@ -321,16 +292,15 @@
   RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
   DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/2ceb14ba-5e39-4d49-93f5-7c3baa05aa0d>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Full Frame Region
   Enabled: true
   Layers: 4
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 240511ea-f74d-4aee-8e82-0ff883f4d4f3
     - !<own> 4805eabb-1d45-4e55-b75d-ed2fb8d3b8bf
@@ -338,8 +308,7 @@
     - !<own> bf038dfb-c99c-41f1-a28b-9ff44621372c
     - !<own> d68f572b-4ed0-49aa-8b15-a5cebb31c6d1
 - !<ScreenTransform/30fd10a9-68c9-467a-a460-f68d21122a58>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -371,39 +340,34 @@
     right: 0.000000
     top: 0.000000
 - !<SceneObject/4805eabb-1d45-4e55-b75d-ed2fb8d3b8bf>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: CameraBackground
   Enabled: true
   Layers: 4
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> fd7c8863-0312-42c3-a926-f0b64328de59
     - !<own> b70667f4-e572-4f1a-88a1-eaf380a467cb
 - !<SceneObject/482a6d2b-641f-4092-ab01-2701fac51143>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: MainController
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> dc215160-eac2-4b19-8c51-8a36c114e138
 - !<ScreenTransform/4c3560bf-6bf2-4e78-9217-1e44aab4f0d2>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -435,8 +399,7 @@
     right: 0.000000
     top: 0.000000
 - !<LookAtComponent/54e43bbf-111a-436f-9d9b-8e4a4628f329>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Look At
   Enabled: true
   LookAtMode: LookAtPoint
@@ -445,16 +408,15 @@
   Target: !<reference> 00000000-0000-0065-0000-000000000064
   OffsetRotation: {x: 0.000000, y: 0.000000, z: 0.000000}
 - !<SceneObject/57bb7bee-b70e-4d5d-a822-01975f1b3b57>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Overlay Camera
   Enabled: true
   Layers: 2
-  LocalTransform:
-    position: {x: -120.000000, y: 0.000000, z: 40.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: -120.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> bd595659-630b-4a97-aea2-1f02b04cd935
     - !<own> d332dc3f-728d-48e1-843c-ef42022940fc
@@ -462,15 +424,13 @@
     - !<own> f0109d2e-9562-4fc6-b043-67af0502ec13
     - !<own> b4231420-0952-4a5e-ac7c-afc7e3fd7fe4
 - !<ScreenRegionComponent/5a517ca0-ed14-4e63-a74d-3f3026bc1317>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Region
   Enabled: true
   ScreenRegionType: FullFrame
   ResizeWithKeyboard: false
 - !<DeviceTracking/5c341693-ec49-40ad-940a-62315fe68e90>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Device Tracking
   Enabled: true
   DeviceTrackingMode: World
@@ -479,8 +439,7 @@
   SurfaceOptions: !<SurfaceOptions>
     EnhanceWithNativeAR: false
 - !<ScreenTransform/6b557b7d-1a58-4703-85fa-49dce98c5a1f>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -512,8 +471,7 @@
     right: 0.000000
     top: 0.000000
 - !<Image/6f6f364e-474a-4356-aa64-088a7bdd2607>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Image
   Enabled: true
   RenderOrder: 0
@@ -531,56 +489,50 @@
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/7cccca64-e074-4c6f-af4f-395bc4a62a89>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Orthographic Camera
   Enabled: true
   Layers: 1048576
-  LocalTransform:
-    position: {x: -120.000000, y: 0.000000, z: 40.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: -120.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 02e392bf-6835-4740-b298-80a55206c18c
   Components:
     - !<own> 270ed220-ad2d-414e-afb0-0cdf10046c5b
     - !<own> ffdb3634-eb32-4c56-9c73-cc16b0f212f8
 - !<SceneObject/8459b74f-5b2f-4ec9-85ea-a644fd14bbf2>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Preview Image
   Enabled: true
   Layers: 1048576
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> f4267c4e-c813-4a89-95d5-a2348ef842cf
     - !<own> 6f6f364e-474a-4356-aa64-088a7bdd2607
 - !<SceneObject/8e9cd40b-6cac-47b5-b5c1-5c69c71ac894>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: SessionCodeText
   Enabled: true
   Layers: 2
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> fe2a4b7d-af2d-4d26-bf3f-7477ab7bd041
     - !<own> 9be3e27c-7da4-4040-a634-9e137b559295
 - !<ScriptComponent/93e29a1a-0452-41e9-9356-5b69e89741e7>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Behavior
   Enabled: true
   ScriptAsset: !<reference> a92b8e3e-690d-4b45-b744-161ceabc0ffc
@@ -888,8 +840,7 @@
     animateMeshWeight: true
     animateMeshLoop: true
     animateMeshStopOtherLayers: true
-  ScriptTypesDefault:
-    {}
+  ScriptTypesDefault: {}
   ScriptInputs:
     "":
       triggeringEventType: TouchEvent
@@ -939,8 +890,7 @@
       machineLearningEventMlComponent: !<reference.MLComponent> 00000000-0000-0000-0000-000000000000
       recordingEventEventType: SnapRecordStartEvent
       onCustomTriggerTriggerName: ""
-      onCustomTriggerTriggerNames: !<string[]>
-        []
+      onCustomTriggerTriggerNames: !<string[]> []
       onCustomTriggerUseList: false
       physicsColliderEventCollider: !<reference.ColliderComponent> 00000000-0000-0000-0000-000000000000
       physicsColliderEventCollisionType: Collision
@@ -949,11 +899,9 @@
       physicsColliderEventOverlapDynamic: true
       physicsColliderEventOverlapIntangible: true
       physicsColliderEventFilterObjectsBy: None
-      physicsColliderEventAllowedObjects: !<reference.ColliderComponent[]>
-        []
+      physicsColliderEventAllowedObjects: !<reference.ColliderComponent[]> []
       physicsColliderEventNameMatchType: Equals
-      physicsColliderEventAllowedNames: !<string[]>
-        []
+      physicsColliderEventAllowedNames: !<string[]> []
       physicsRaycastRaycastSource: touch
       physicsRaycastSourceObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
       physicsRaycastFlipForwardVec: false
@@ -970,11 +918,9 @@
       physicsRaycastOverlapDynamic: true
       physicsRaycastOverlapIntangible: true
       physicsRaycastFilterObjectsBy: None
-      physicsRaycastAllowedObjects: !<reference.ColliderComponent[]>
-        []
+      physicsRaycastAllowedObjects: !<reference.ColliderComponent[]> []
       physicsRaycastNameMatchType: Equals
-      physicsRaycastAllowedNames: !<string[]>
-        []
+      physicsRaycastAllowedNames: !<string[]> []
       triggerLimitType: Always
       triggerInterval: !<float> 1.000000
       triggerDelay: !<float> 0.000000
@@ -1104,30 +1050,18 @@
       callScriptAPI_arg1AssetValue: !<reference.Asset> 00000000-0000-0000-0000-000000000000
       callScriptAPI_arg1TextureValue: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       callScriptAPI_arg1ComponentValue: !<reference.Component> 00000000-0000-0000-0000-000000000000
-      callScriptAPI_arg1BoolArrayValue: !<bool[]>
-        []
-      callScriptAPI_arg1IntArrayValue: !<int[]>
-        []
-      callScriptAPI_arg1FloatArrayValue: !<float[]>
-        []
-      callScriptAPI_arg1StringArrayValue: !<string[]>
-        []
-      callScriptAPI_arg1Vec2ArrayValue: !<Vec2[]>
-        []
-      callScriptAPI_arg1Vec3ArrayValue: !<Vec3[]>
-        []
-      callScriptAPI_arg1Vec4ArrayValue: !<Vec4[]>
-        []
-      callScriptAPI_arg1QuatArrayValue: !<Quat[]>
-        []
-      callScriptAPI_arg1SceneObjectArrayValue: !<reference.SceneObject[]>
-        []
-      callScriptAPI_arg1AssetArrayValue: !<reference.Asset[]>
-        []
-      callScriptAPI_arg1TextureArrayValue: !<reference.Texture[]>
-        []
-      callScriptAPI_arg1ComponentArrayValue: !<reference.Component[]>
-        []
+      callScriptAPI_arg1BoolArrayValue: !<bool[]> []
+      callScriptAPI_arg1IntArrayValue: !<int[]> []
+      callScriptAPI_arg1FloatArrayValue: !<float[]> []
+      callScriptAPI_arg1StringArrayValue: !<string[]> []
+      callScriptAPI_arg1Vec2ArrayValue: !<Vec2[]> []
+      callScriptAPI_arg1Vec3ArrayValue: !<Vec3[]> []
+      callScriptAPI_arg1Vec4ArrayValue: !<Vec4[]> []
+      callScriptAPI_arg1QuatArrayValue: !<Quat[]> []
+      callScriptAPI_arg1SceneObjectArrayValue: !<reference.SceneObject[]> []
+      callScriptAPI_arg1AssetArrayValue: !<reference.Asset[]> []
+      callScriptAPI_arg1TextureArrayValue: !<reference.Texture[]> []
+      callScriptAPI_arg1ComponentArrayValue: !<reference.Component[]> []
       callScriptAPI_arg2ValueType: None
       callScriptAPI_arg2BoolValue: false
       callScriptAPI_arg2IntValue: 0
@@ -1143,30 +1077,18 @@
       callScriptAPI_arg2AssetValue: !<reference.Asset> 00000000-0000-0000-0000-000000000000
       callScriptAPI_arg2TextureValue: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       callScriptAPI_arg2ComponentValue: !<reference.Component> 00000000-0000-0000-0000-000000000000
-      callScriptAPI_arg2BoolArrayValue: !<bool[]>
-        []
-      callScriptAPI_arg2IntArrayValue: !<int[]>
-        []
-      callScriptAPI_arg2FloatArrayValue: !<float[]>
-        []
-      callScriptAPI_arg2StringArrayValue: !<string[]>
-        []
-      callScriptAPI_arg2Vec2ArrayValue: !<Vec2[]>
-        []
-      callScriptAPI_arg2Vec3ArrayValue: !<Vec3[]>
-        []
-      callScriptAPI_arg2Vec4ArrayValue: !<Vec4[]>
-        []
-      callScriptAPI_arg2QuatArrayValue: !<Quat[]>
-        []
-      callScriptAPI_arg2SceneObjectArrayValue: !<reference.SceneObject[]>
-        []
-      callScriptAPI_arg2AssetArrayValue: !<reference.Asset[]>
-        []
-      callScriptAPI_arg2TextureArrayValue: !<reference.Texture[]>
-        []
-      callScriptAPI_arg2ComponentArrayValue: !<reference.Component[]>
-        []
+      callScriptAPI_arg2BoolArrayValue: !<bool[]> []
+      callScriptAPI_arg2IntArrayValue: !<int[]> []
+      callScriptAPI_arg2FloatArrayValue: !<float[]> []
+      callScriptAPI_arg2StringArrayValue: !<string[]> []
+      callScriptAPI_arg2Vec2ArrayValue: !<Vec2[]> []
+      callScriptAPI_arg2Vec3ArrayValue: !<Vec3[]> []
+      callScriptAPI_arg2Vec4ArrayValue: !<Vec4[]> []
+      callScriptAPI_arg2QuatArrayValue: !<Quat[]> []
+      callScriptAPI_arg2SceneObjectArrayValue: !<reference.SceneObject[]> []
+      callScriptAPI_arg2AssetArrayValue: !<reference.Asset[]> []
+      callScriptAPI_arg2TextureArrayValue: !<reference.Texture[]> []
+      callScriptAPI_arg2ComponentArrayValue: !<reference.Component[]> []
       callScriptAPI_valueValueType: float
       callScriptAPI_valueBoolValue: false
       callScriptAPI_valueIntValue: 0
@@ -1182,33 +1104,20 @@
       callScriptAPI_valueAssetValue: !<reference.Asset> 00000000-0000-0000-0000-000000000000
       callScriptAPI_valueTextureValue: !<reference.Texture> 00000000-0000-0000-0000-000000000000
       callScriptAPI_valueComponentValue: !<reference.Component> 00000000-0000-0000-0000-000000000000
-      callScriptAPI_valueBoolArrayValue: !<bool[]>
-        []
-      callScriptAPI_valueIntArrayValue: !<int[]>
-        []
-      callScriptAPI_valueFloatArrayValue: !<float[]>
-        []
-      callScriptAPI_valueStringArrayValue: !<string[]>
-        []
-      callScriptAPI_valueVec2ArrayValue: !<Vec2[]>
-        []
-      callScriptAPI_valueVec3ArrayValue: !<Vec3[]>
-        []
-      callScriptAPI_valueVec4ArrayValue: !<Vec4[]>
-        []
-      callScriptAPI_valueQuatArrayValue: !<Quat[]>
-        []
-      callScriptAPI_valueSceneObjectArrayValue: !<reference.SceneObject[]>
-        []
-      callScriptAPI_valueAssetArrayValue: !<reference.Asset[]>
-        []
-      callScriptAPI_valueTextureArrayValue: !<reference.Texture[]>
-        []
-      callScriptAPI_valueComponentArrayValue: !<reference.Component[]>
-        []
+      callScriptAPI_valueBoolArrayValue: !<bool[]> []
+      callScriptAPI_valueIntArrayValue: !<int[]> []
+      callScriptAPI_valueFloatArrayValue: !<float[]> []
+      callScriptAPI_valueStringArrayValue: !<string[]> []
+      callScriptAPI_valueVec2ArrayValue: !<Vec2[]> []
+      callScriptAPI_valueVec3ArrayValue: !<Vec3[]> []
+      callScriptAPI_valueVec4ArrayValue: !<Vec4[]> []
+      callScriptAPI_valueQuatArrayValue: !<Quat[]> []
+      callScriptAPI_valueSceneObjectArrayValue: !<reference.SceneObject[]> []
+      callScriptAPI_valueAssetArrayValue: !<reference.Asset[]> []
+      callScriptAPI_valueTextureArrayValue: !<reference.Texture[]> []
+      callScriptAPI_valueComponentArrayValue: !<reference.Component[]> []
       sendCustomTriggerTriggerName: ""
-      sendCustomTriggerTriggerNames: !<string[]>
-        []
+      sendCustomTriggerTriggerNames: !<string[]> []
       sendCustomTriggerUseList: false
       sendCustomTriggerLoopAfterEnd: true
       physicsApplyForceBody: !<reference.BodyComponent> 00000000-0000-0000-0000-000000000000
@@ -1238,11 +1147,9 @@
       animateMeshLoop: false
       animateMeshStopOtherLayers: true
   ScriptTypes:
-    "":
-      {}
+    "": {}
 - !<Text/9be3e27c-7da4-4040-a634-9e137b559295>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Text
   Enabled: true
   RenderOrder: 0
@@ -1317,38 +1224,34 @@
   DepthTest: false
   TwoSided: false
 - !<SceneObject/a1a831f9-5091-49be-aea6-d53c33517553>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Object 0
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> d769c324-a429-4944-9ffc-5582509d87d7
 - !<SceneObject/aa71ed36-ef15-4298-9632-24af0e903f6a>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Composite Camera
   Enabled: true
   Layers: 4
-  LocalTransform:
-    position: {x: -120.000000, y: 0.000000, z: 40.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: -120.000000, y: 0.000000, z: 40.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 2ceb14ba-5e39-4d49-93f5-7c3baa05aa0d
   Components:
     - !<own> ce26a126-f5a4-4ab1-8fea-7f5ad9e8f9e4
 - !<Canvas/b4231420-0952-4a5e-ac7c-afc7e3fd7fe4>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Canvas
   Enabled: true
   UnitType: Points
@@ -1359,8 +1262,7 @@
     right: 15.000000
     top: 20.000000
 - !<Image/b70667f4-e572-4f1a-88a1-eaf380a467cb>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Image
   Enabled: true
   RenderOrder: -1
@@ -1378,39 +1280,35 @@
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/b80e6fdb-9f8d-43c4-8e2f-17c24088fb0f>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Behavior
   Enabled: true
   Layers: 1
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
-  Children:
-    []
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children: []
   Components:
     - !<own> 93e29a1a-0452-41e9-9356-5b69e89741e7
 - !<SceneObject/bd595659-630b-4a97-aea2-1f02b04cd935>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Full Frame Region
   Enabled: true
   Layers: 2
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 19141c2d-47d1-441c-ab7e-198caef795d0
   Components:
     - !<own> 6b557b7d-1a58-4703-85fa-49dce98c5a1f
     - !<own> 07ef50a3-4184-4bfa-ae76-87cf7cb1fa6e
 - !<ScreenTransform/bf038dfb-c99c-41f1-a28b-9ff44621372c>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -1442,8 +1340,7 @@
     right: 0.000000
     top: 0.000000
 - !<ScreenTransform/c6b78e13-5e6c-43e0-8e67-c0f890384ff0>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -1475,8 +1372,7 @@
     right: 0.000000
     top: 0.000000
 - !<Camera/ce26a126-f5a4-4ab1-8fea-7f5ad9e8f9e4>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Camera
   Enabled: true
   renderLayer: 4
@@ -1506,24 +1402,22 @@
   RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
   DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
 - !<SceneObject/d332dc3f-728d-48e1-843c-ef42022940fc>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Full Frame Region 1
   Enabled: true
   Layers: 2
-  LocalTransform:
-    position: {x: 0.000000, y: 0.000000, z: 0.000000}
-    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
-    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
-    hasSegmentScaleCompensation: false
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
   Children:
     - !<own> 8e9cd40b-6cac-47b5-b5c1-5c69c71ac894
   Components:
     - !<own> 4c3560bf-6bf2-4e78-9217-1e44aab4f0d2
     - !<own> fd377a64-c0af-4b39-9189-2551185f3e7c
 - !<Text/d41c0924-b0e7-451e-ae09-0e6bd6367088>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Text
   Enabled: true
   RenderOrder: 0
@@ -1598,15 +1492,13 @@
   DepthTest: false
   TwoSided: false
 - !<ScreenRegionComponent/d68f572b-4ed0-49aa-8b15-a5cebb31c6d1>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Region
   Enabled: true
   ScreenRegionType: SafeRender
   ResizeWithKeyboard: false
 - !<ScriptComponent/d769c324-a429-4944-9ffc-5582509d87d7>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: InstantWorldHitTest
   Enabled: true
   ScriptAsset: !<reference> 30bb5dd2-a361-469b-9f7a-d0c7da40e9bd
@@ -1614,8 +1506,7 @@
     raycastDistMaxM: true
     callbackListMax: true
     frameProcessingMax: true
-  ScriptTypesDefault:
-    {}
+  ScriptTypesDefault: {}
   ScriptInputs:
     "":
       camera: !<reference.SceneObject> 00000000-0000-0065-0000-000000000064
@@ -1624,23 +1515,19 @@
       callbackListMax: !<float> 100.000000
       frameProcessingMax: !<float> 10.000000
   ScriptTypes:
-    "":
-      {}
+    "": {}
 - !<ScriptComponent/dc215160-eac2-4b19-8c51-8a36c114e138>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: MainController
   Enabled: true
   ScriptAsset: !<reference> d6004927-9e58-4834-bf7f-e10aea724113
-  ScriptInputsDefault:
-    {}
-  ScriptTypesDefault:
-    {}
+  ScriptInputsDefault: {}
+  ScriptTypesDefault: {}
   ScriptInputs:
     "":
       preview: !<reference.Image> 6f6f364e-474a-4356-aa64-088a7bdd2607
       internetModule: !<reference.InternetModule> aae8fcd7-3991-425a-8025-47c60fcb0db8
-      wssURL: f6648b078ca5.ngrok-free.app
+      wssURL: 9eee21444447.ngrok-free.app
       perspectiveCam: !<reference.Camera> 00000000-0000-0065-0000-000000000065
       renderTarget: !<reference.Texture> 08e8eacd-5c0e-498d-8d10-df6d7e7fe54c
       lookAt: !<reference.LookAtComponent> 54e43bbf-111a-436f-9d9b-8e4a4628f329
@@ -1650,11 +1537,9 @@
       textToSpeech: !<reference.TextToSpeechModule> 9791bf83-28b9-4374-afcb-f5cff257a879
       screenCropTex: !<reference.Texture> ce382447-e5ea-45d0-a8c6-92dabed15f4c
   ScriptTypes:
-    "":
-      {}
+    "": {}
 - !<Camera/f0109d2e-9562-4fc6-b043-67af0502ec13>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Camera
   Enabled: true
   renderLayer: 2
@@ -1684,8 +1569,7 @@
   RayTracing: !<reference> 00000000-0000-0000-0000-000000000000
   DevicePropertiesSource: !<reference> 00000000-0000-0000-0000-000000000000
 - !<Image/f0b35c5e-fc5b-4b24-9d4f-4c93e0b9c855>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Image
   Enabled: true
   RenderOrder: 0
@@ -1703,8 +1587,7 @@
   Pivot: {x: 0.000000, y: 0.000000}
   ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
 - !<ScreenTransform/f4267c4e-c813-4a89-95d5-a2348ef842cf>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: true
@@ -1736,15 +1619,13 @@
     right: 0.000000
     top: 0.000000
 - !<ScreenRegionComponent/fd377a64-c0af-4b39-9189-2551185f3e7c>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Region
   Enabled: true
   ScreenRegionType: FullFrame
   ResizeWithKeyboard: false
 - !<ScreenTransform/fd7c8863-0312-42c3-a926-f0b64328de59>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -1776,8 +1657,7 @@
     right: 0.000000
     top: 0.000000
 - !<ScreenTransform/fe2a4b7d-af2d-4d26-bf3f-7477ab7bd041>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Screen Transform
   Enabled: true
   IsAdvanced: false
@@ -1809,8 +1689,7 @@
     right: 0.000000
     top: 0.000000
 - !<Canvas/ffdb3634-eb32-4c56-9c73-cc16b0f212f8>
-  PrefabRemaps:
-    []
+  PrefabRemaps: []
   Name: Canvas
   Enabled: true
   UnitType: Points

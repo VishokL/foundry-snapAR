@@ -1,12 +1,15 @@
 studioVersion:
   major: 5
-  minor: 10
-  patch: 1
-  build: 25061003
+  minor: 15
+  patch: 0
+  build: 25101318
   type: Public
+  buildFlavor: release
+  timestamp: 1760172167000
+  commit: ef108cc014c74df3fdb032b3a6e953f4647cc72f
 coreVersion: 313
 clientVersion: 13.420000
-updateCheckpoint: 61
+updateCheckpoint: 76
 sceneId: 0a1ccb1a-fe88-4fbb-9883-e3af3c75fd99
 viewConfig:
   simulation:

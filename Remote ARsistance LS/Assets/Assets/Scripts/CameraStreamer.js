@@ -1,14 +1,26 @@
 function startStreaming(script, socket, cameraModule) {
     let request = CameraModule.createCameraRequest();
-    request.cameraId =global.deviceInfoSystem.isEditor()?CameraModule.CameraId.Default_Color:CameraModule.CameraId.Left_Color;
+    request.cameraId = global.deviceInfoSystem.isEditor() ? CameraModule.CameraId.Default_Color : CameraModule.CameraId.Left_Color;
     let texture = cameraModule.requestCamera(request);
+
+    // Frame rate limiting to reduce bandwidth and improve latency
+    let lastFrameTime = 0;
+    const targetFPS = 15; // Reduced from unlimited to 15 FPS
+    const frameInterval = 1000 / targetFPS; // ~66ms between frames
 
     texture.control.onNewFrame.add(async () => {
         script.preview.mainPass.baseTex = texture;
-script.screenCropTex.control.inputTexture = texture;       
-         try {
-           
-            let base64 = await encodeTextureToBase64(script.renderTarget);
+        script.screenCropTex.control.inputTexture = texture;
+        
+        // Frame rate limiting
+        const currentTime = Date.now();
+        if (currentTime - lastFrameTime < frameInterval) {
+            return; // Skip this frame to maintain target FPS
+        }
+        lastFrameTime = currentTime;
+        
+        try {
+            let base64 = await encodeTextureToBase64Optimized(script.renderTarget);
             socket.send(base64 + "|||FRAME_END|||");
         } catch (e) {
             print("Encoding error: " + e);
@@ -76,6 +88,19 @@ function encodeTextureToBase64(texture) {
             resolve,
             reject,
             CompressionQuality.IntermediateQuality,
+            EncodingType.Jpg
+        );
+    });
+}
+
+// Optimized encoding function for lower latency
+function encodeTextureToBase64Optimized(texture) {
+    return new Promise((resolve, reject) => {
+        Base64.encodeTextureAsync(
+            texture,
+            resolve,
+            reject,
+            CompressionQuality.LowQuality, // Lower quality = smaller files = faster transmission
             EncodingType.Jpg
         );
     });

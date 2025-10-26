@@ -5,28 +5,22 @@
   PrimaryAsset: !<reference> d6004927-9e58-4834-bf7f-e10aea724113
   PackageType: NotAPackage
   PackagePolicy: CannotBeUnpacked
-  ExtraData:
-    {}
+  ExtraData: {}
   AssetDataMap:
     JavaScriptAsset: !<own> f699911a-eb5c-4df6-837c-e9e29047a640
-  DependentFiles:
-    []
-  ImporterSettings: !<AssetImporterSettings>
-    {}
+  DependentFiles: []
+  ImporterSettings: !<AssetImporterSettings> {}
   CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
 - !<ScriptAssetData/f699911a-eb5c-4df6-837c-e9e29047a640>
   SvgIcon: ""
   SetupScript:
     code: ""
   Description: ""
-  InternalVersion: 0
   VersionMajor: 0
   VersionMinor: 0
   VersionPatch: 0
   ComponentUid: 3392bf80-b66c-4af4-9e5c-09a8de739da7
   ExportUid: 00000000-0000-0000-0000-000000000000
-  CurrentVisibility: Editable
-  MaxVisibility: Editable
   ScriptInputsHidden:
     chatText: false
     instantWorldHitTest: false
@@ -39,8 +33,7 @@
     sessionCodeText: false
     textToSpeech: false
     wssURL: false
-  ScriptTypesHidden:
-    {}
+  ScriptTypesHidden: {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
   DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
   DefaultScriptInputs:
@@ -56,5 +49,4 @@
       textToSpeech: !<reference.TextToSpeechModule> 00000000-0000-0000-0000-000000000000
       screenCropTex: !<reference.Texture> 00000000-0000-0000-0000-000000000000
   ScriptTypes:
-    -
-      {}
+    - {}

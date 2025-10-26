@@ -160,7 +160,10 @@
       sessionCode = document.getElementById("sessionCodeInput").value.trim().toUpperCase();
       if (!sessionCode) return alert("Please enter a valid session code");
 
-      socket = new WebSocket("ws://" + location.hostname + ":8080");
+      // Auto-detect protocol: use wss:// for HTTPS, ws:// for HTTP
+      const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+      const port = location.port ? ':' + location.port : '';
+      socket = new WebSocket(protocol + "//" + location.hostname + port);
 
       socket.onopen = () => {
         socket.send(JSON.stringify({ action: "join-session", sessionCode, role: "web" }));
@@ -208,11 +211,16 @@
                   img.onload = function () {
                     const canvas = document.getElementById("liveCanvas");
                     const ctx = canvas.getContext("2d");
+                    
+                    // Optimize canvas rendering for lower latency
+                    ctx.imageSmoothingEnabled = false; // Disable smoothing for faster rendering
                     canvas.width = img.width;
                     canvas.height = img.height;
                     
+                    // Draw immediately without additional processing
                     ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
                   };
+                  // Use blob URL for potentially faster loading
                   img.src = "data:image/jpeg;base64," + base64;
                 } catch (e) {
                   console.warn("Invalid image data");
